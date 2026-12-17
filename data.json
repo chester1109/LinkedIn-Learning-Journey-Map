@@ -1,94 +1,94 @@
 {
-  "updatedAt": "2026-12-08T10:00:00+08:00",
-  "dataAsOf": "2026-12-08",
+  "updatedAt": "2026-12-16T10:00:00+08:00",
+  "dataAsOf": "2026-12-16",
   "kpis": [
     {
       "key": "activation",
-      "value": 44.1,
+      "value": 46.0,
       "target": 90,
-      "note": "🎯 目標達成率 49.0%",
-      "noteEn": "🎯 49.0% of target",
-      "noteEs": "🎯 49.0% del objetivo",
+      "note": "🎯 目標達成率 51.1%",
+      "noteEn": "🎯 51.1% of target",
+      "noteEs": "🎯 51.1% del objetivo",
       "sites": [
         {
           "id": "WYHQ",
-          "val": 44.0
+          "val": 45.4
         },
         {
           "id": "WYMTN",
-          "val": 51.3
+          "val": 52.2
         },
         {
           "id": "WYMY",
-          "val": 42.1
+          "val": 43.0
         },
         {
           "id": "WYUS/MUS",
-          "val": 33.6
+          "val": 35.7
         },
         {
           "id": "WYMX",
-          "val": 39.5
+          "val": 45.3
         }
       ]
     },
     {
       "key": "mau",
-      "value": 40.4,
+      "value": 42.4,
       "target": 50,
-      "note": "🎯 距目標 9.6%",
-      "noteEn": "🎯 9.6% to target",
-      "noteEs": "🎯 9.6% hasta el objetivo",
+      "note": "🎯 距目標 7.6%",
+      "noteEn": "🎯 7.6% to target",
+      "noteEs": "🎯 7.6% hasta el objetivo",
       "sites": [
         {
           "id": "WYHQ",
-          "val": 29.3
+          "val": 30.1
         },
         {
           "id": "WYMTN",
-          "val": 62.2
+          "val": 62.4
         },
         {
           "id": "WYMY",
-          "val": 27.9
+          "val": 28.7
         },
         {
           "id": "WYUS/MUS",
-          "val": 22.1
+          "val": 25.3
         },
         {
           "id": "WYMX",
-          "val": 51.2
+          "val": 60.8
         }
       ]
     },
     {
       "key": "avghours",
-      "value": 70.8,
+      "value": 73.7,
       "target": 30,
-      "note": "⏱️ 達標 +40.8 分鐘",
-      "noteEn": "⏱️ +40.8 min over target",
-      "noteEs": "⏱️ +40.8 min sobre el objetivo",
+      "note": "⏱️ 達標 +43.7 分鐘",
+      "noteEn": "⏱️ +43.7 min over target",
+      "noteEs": "⏱️ +43.7 min sobre el objetivo",
       "sites": [
         {
           "id": "WYHQ",
-          "val": 61.3
+          "val": 58.9
         },
         {
           "id": "WYMTN",
-          "val": 91.6
+          "val": 113.8
         },
         {
           "id": "WYMY",
-          "val": 113.9
+          "val": 108.8
         },
         {
           "id": "WYUS/MUS",
-          "val": 2.6
+          "val": 5.0
         },
         {
           "id": "WYMX",
-          "val": 34.8
+          "val": 32.8
         }
       ]
     }
@@ -96,35 +96,35 @@
   "sites": [
     {
       "id": "WYHQ",
-      "participants": 878,
-      "activationRate": 44.0
+      "participants": 919,
+      "activationRate": 45.4
     },
     {
       "id": "WYTN",
-      "participants": 548,
-      "activationRate": 51.3
+      "participants": 556,
+      "activationRate": 52.2
     },
     {
       "id": "WYMY",
-      "participants": 301,
-      "activationRate": 42.1
+      "participants": 307,
+      "activationRate": 43.0
     },
     {
       "id": "WYUS",
-      "participants": 86,
-      "activationRate": 33.6
+      "participants": 91,
+      "activationRate": 35.7
     },
     {
       "id": "WYMX",
-      "participants": 283,
-      "activationRate": 39.5
+      "participants": 324,
+      "activationRate": 45.3
     }
   ],
   "topLearners": [
     {
       "name": "Cyrus Ng",
       "site": "WYHQ",
-      "hours": 1085.1
+      "hours": 1108.2
     },
     {
       "name": "Lin Zhuang",
@@ -132,34 +132,34 @@
       "hours": 951.0
     },
     {
-      "name": "WH Yew",
-      "site": "WYMY",
-      "hours": 880.4
-    },
-    {
-      "name": "Gavin Rajkumar",
-      "site": "WYMY",
-      "hours": 822.8
-    },
-    {
       "name": "Leo Lin",
       "site": "WYHQ",
-      "hours": 787.1
-    },
-    {
-      "name": "Richard Ruan",
-      "site": "WYHQ",
-      "hours": 774.0
+      "hours": 942.8
     },
     {
       "name": "Joye Lee",
       "site": "WYMTN",
-      "hours": 727.1
+      "hours": 930.4
+    },
+    {
+      "name": "WH Yew",
+      "site": "WYMY",
+      "hours": 881.8
+    },
+    {
+      "name": "Gavin Rajkumar",
+      "site": "WYMY",
+      "hours": 861.4
+    },
+    {
+      "name": "Richard Ruan",
+      "site": "WYHQ",
+      "hours": 790.9
     },
     {
       "name": "Edan Kao",
       "site": "WYHQ",
-      "hours": 672.0
+      "hours": 676.1
     },
     {
       "name": "Dzulkarnain Jamaluddin",
@@ -169,46 +169,46 @@
     {
       "name": "Jessica Melody",
       "site": "WYMY",
-      "hours": 393.4
+      "hours": 431.6
     }
   ],
   "compliance": {
-    "value": 4.2,
-    "note": "已完成 89 人 / 已啟用 2096 人",
-    "noteEn": "89 completed / 2096 activated",
-    "noteEs": "89 completadas / 2096 activadas",
-    "denomAll": 2096,
-    "denomMgr": 263,
+    "value": 4.1,
+    "note": "已完成 90 人 / 已啟用 2197 人",
+    "noteEn": "90 completed / 2197 activated",
+    "noteEs": "90 completadas / 2197 activadas",
+    "denomAll": 2197,
+    "denomMgr": 280,
     "courses": [
       {
         "name": "AI Leadership",
         "group": "mgr",
         "done": 20,
-        "rate": 7.6
+        "rate": 7.1
       },
       {
         "name": "AI Management Essentials",
         "group": "mgr",
         "done": 29,
-        "rate": 11.0
+        "rate": 10.4
       },
       {
         "name": "AI in Action: Turn Tools into Workday Productivity",
         "group": "all",
-        "done": 98,
-        "rate": 4.7
+        "done": 99,
+        "rate": 4.5
       },
       {
         "name": "AI Starter Zone: From Generative AI to AI Agents",
         "group": "all",
-        "done": 109,
-        "rate": 5.2
+        "done": 111,
+        "rate": 5.1
       },
       {
         "name": "AI Governance: Safety and Responsibility",
         "group": "all",
-        "done": 209,
-        "rate": 10.0
+        "done": 211,
+        "rate": 9.6
       }
     ]
   }
