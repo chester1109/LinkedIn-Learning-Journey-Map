@@ -1,94 +1,94 @@
 {
-  "updatedAt": "2026-12-16T10:00:00+08:00",
-  "dataAsOf": "2026-12-16",
+  "updatedAt": "2026-12-29T10:00:00+08:00",
+  "dataAsOf": "2026-12-29",
   "kpis": [
     {
       "key": "activation",
-      "value": 46.0,
+      "value": 47.4,
       "target": 90,
-      "note": "🎯 目標達成率 51.1%",
-      "noteEn": "🎯 51.1% of target",
-      "noteEs": "🎯 51.1% del objetivo",
+      "note": "🎯 目標達成率 52.7%",
+      "noteEn": "🎯 52.7% of target",
+      "noteEs": "🎯 52.7% del objetivo",
       "sites": [
         {
           "id": "WYHQ",
-          "val": 45.4
+          "val": 47.2
         },
         {
           "id": "WYMTN",
-          "val": 52.2
+          "val": 53.2
         },
         {
           "id": "WYMY",
-          "val": 43.0
+          "val": 43.5
         },
         {
           "id": "WYUS/MUS",
-          "val": 35.7
+          "val": 36.2
         },
         {
           "id": "WYMX",
-          "val": 45.3
+          "val": 47.0
         }
       ]
     },
     {
       "key": "mau",
-      "value": 42.4,
+      "value": 36.8,
       "target": 50,
-      "note": "🎯 距目標 7.6%",
-      "noteEn": "🎯 7.6% to target",
-      "noteEs": "🎯 7.6% hasta el objetivo",
+      "note": "🎯 距目標 13.2%",
+      "noteEn": "🎯 13.2% to target",
+      "noteEs": "🎯 13.2% hasta el objetivo",
       "sites": [
         {
           "id": "WYHQ",
-          "val": 30.1
+          "val": 36.4
         },
         {
           "id": "WYMTN",
-          "val": 62.4
+          "val": 28.6
         },
         {
           "id": "WYMY",
-          "val": 28.7
+          "val": 27.2
         },
         {
           "id": "WYUS/MUS",
-          "val": 25.3
+          "val": 20.7
         },
         {
           "id": "WYMX",
-          "val": 60.8
+          "val": 65.6
         }
       ]
     },
     {
       "key": "avghours",
-      "value": 73.7,
+      "value": 65.4,
       "target": 30,
-      "note": "⏱️ 達標 +43.7 分鐘",
-      "noteEn": "⏱️ +43.7 min over target",
-      "noteEs": "⏱️ +43.7 min sobre el objetivo",
+      "note": "⏱️ 達標 +35.4 分鐘",
+      "noteEn": "⏱️ +35.4 min over target",
+      "noteEs": "⏱️ +35.4 min sobre el objetivo",
       "sites": [
         {
           "id": "WYHQ",
-          "val": 58.9
+          "val": 60.4
         },
         {
           "id": "WYMTN",
-          "val": 113.8
+          "val": 75.1
         },
         {
           "id": "WYMY",
-          "val": 108.8
+          "val": 123.3
         },
         {
           "id": "WYUS/MUS",
-          "val": 5.0
+          "val": 5.1
         },
         {
           "id": "WYMX",
-          "val": 32.8
+          "val": 26.5
         }
       ]
     }
@@ -96,35 +96,50 @@
   "sites": [
     {
       "id": "WYHQ",
-      "participants": 919,
-      "activationRate": 45.4
+      "participants": 979,
+      "activationRate": 47.2
     },
     {
       "id": "WYTN",
-      "participants": 556,
-      "activationRate": 52.2
+      "participants": 566,
+      "activationRate": 53.2
     },
     {
       "id": "WYMY",
-      "participants": 307,
-      "activationRate": 43.0
+      "participants": 309,
+      "activationRate": 43.5
     },
     {
       "id": "WYUS",
-      "participants": 91,
-      "activationRate": 35.7
+      "participants": 92,
+      "activationRate": 36.2
     },
     {
       "id": "WYMX",
-      "participants": 324,
-      "activationRate": 45.3
+      "participants": 334,
+      "activationRate": 47.0
     }
   ],
   "topLearners": [
     {
+      "name": "Leo Lin",
+      "site": "WYHQ",
+      "hours": 1239.6
+    },
+    {
       "name": "Cyrus Ng",
       "site": "WYHQ",
-      "hours": 1108.2
+      "hours": 1137.1
+    },
+    {
+      "name": "Joye Lee",
+      "site": "WYMTN",
+      "hours": 981.8
+    },
+    {
+      "name": "Gavin Rajkumar",
+      "site": "WYMY",
+      "hours": 973.4
     },
     {
       "name": "Lin Zhuang",
@@ -132,83 +147,68 @@
       "hours": 951.0
     },
     {
-      "name": "Leo Lin",
+      "name": "Richard Ruan",
       "site": "WYHQ",
-      "hours": 942.8
-    },
-    {
-      "name": "Joye Lee",
-      "site": "WYMTN",
-      "hours": 930.4
+      "hours": 917.7
     },
     {
       "name": "WH Yew",
       "site": "WYMY",
-      "hours": 881.8
-    },
-    {
-      "name": "Gavin Rajkumar",
-      "site": "WYMY",
-      "hours": 861.4
-    },
-    {
-      "name": "Richard Ruan",
-      "site": "WYHQ",
-      "hours": 790.9
+      "hours": 893.5
     },
     {
       "name": "Edan Kao",
       "site": "WYHQ",
-      "hours": 676.1
+      "hours": 683.0
     },
     {
       "name": "Dzulkarnain Jamaluddin",
       "site": "WYMY",
-      "hours": 613.6
+      "hours": 614.3
     },
     {
       "name": "Jessica Melody",
       "site": "WYMY",
-      "hours": 431.6
+      "hours": 561.8
     }
   ],
   "compliance": {
-    "value": 4.1,
-    "note": "已完成 90 人 / 已啟用 2197 人",
-    "noteEn": "90 completed / 2197 activated",
-    "noteEs": "90 completadas / 2197 activadas",
-    "denomAll": 2197,
-    "denomMgr": 280,
+    "value": 3.9,
+    "note": "已完成 90 人 / 已啟用 2280 人",
+    "noteEn": "90 completed / 2280 activated",
+    "noteEs": "90 completadas / 2280 activadas",
+    "denomAll": 2280,
+    "denomMgr": 290,
     "courses": [
       {
         "name": "AI Leadership",
         "group": "mgr",
-        "done": 20,
-        "rate": 7.1
+        "done": 21,
+        "rate": 7.2
       },
       {
         "name": "AI Management Essentials",
         "group": "mgr",
         "done": 29,
-        "rate": 10.4
+        "rate": 10.0
       },
       {
         "name": "AI in Action: Turn Tools into Workday Productivity",
         "group": "all",
         "done": 99,
-        "rate": 4.5
+        "rate": 4.3
       },
       {
         "name": "AI Starter Zone: From Generative AI to AI Agents",
         "group": "all",
-        "done": 111,
-        "rate": 5.1
+        "done": 112,
+        "rate": 4.9
       },
       {
         "name": "AI Governance: Safety and Responsibility",
         "group": "all",
-        "done": 211,
-        "rate": 9.6
+        "done": 213,
+        "rate": 9.3
       }
     ]
   }
